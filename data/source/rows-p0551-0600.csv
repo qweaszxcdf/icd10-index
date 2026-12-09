@@ -137,7 +137,7 @@ image_page,level,chinese,english,code,confidence,malignant_primary,malignant_sec
 554,4,恰当使用正确的物质,correct substance properly administered,R56.8,0.9890347719192505,,,,,
 554,3,癔症性,hysterical,F44.5,0.9570297598838806,,,,,
 554,3,婴儿期,infantile,R56.8,0.9581886529922485,,,,,
-554,4,癫痛-见癫痛,epilepsy - see Epilepsy,,0.767066478729248,,,,,
+554,4,癫痫-见癫痫,epilepsy - see Epilepsy,,0.767066478729248,,,,,
 554,3,晕厥,fainting,R55,0.9339599609375,,,,,
 554,2,惊厥性咳嗽(另见百日咳),Tussis convulsiva (see also Whooping cough),A37.9,0.9923744797706604,,,,,
 554,1,jīng 晶,,,0.9998270869255066,,,,,

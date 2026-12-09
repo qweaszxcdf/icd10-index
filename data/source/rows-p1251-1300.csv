@@ -1694,7 +1694,7 @@ image_page,level,chinese,english,code,confidence,malignant_primary,malignant_sec
 1294,2,翼状胬肉(眼),Pterygium (eye),H11.0,0.9678764343261719,,,,,
 1294,3,颈皮,colli,Q18.3,0.9550268054008484,,,,,
 1294,1,yì 癔,,,0.7336236238479614,,,,,
-1294,2,癔症性癫痛,Hysteroepilepsy,F44.5,0.8294793963432312,,,,,
+1294,2,癔症性癫痫,Hysteroepilepsy,F44.5,0.8294793963432312,,,,,
 1294,2,癔症，癔症性(转换)(分离性状态),"Hysteria, hysterical (conversion) (dissociative state)",F44.9,0.9580507874488831,,,,,
 1294,3,抽搐,convulsions,F44.5,0.9626414775848389,,,,,
 1294,3,焦虑性,anxiety,F41.8,0.9388777017593384,,,,,

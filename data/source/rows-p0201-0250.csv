@@ -946,7 +946,7 @@ image_page,level,chinese,english,code,confidence,malignant_primary,malignant_sec
 225,2,蒂比耶日-魏森巴赫综合征[钙质沉着症],Thibierge-Weissenbach syndrome,M34.8,0.9911255240440369,,,,,
 225,2,蒂策病或蒂策综合征,Tietze's disease or syndrome,M94.0,0.9822179079055786,,,,,
 226,1,diān 癫,,,0.9794023633003235,,,,,
-226,2,癫痛 - 又称 癫痫,Epilepsy,,0.8571743965148926,,,,,
+226,2,癫痫 - 又称 癫痫,Epilepsy,,0.8571743965148926,,,,,
 226,2,癫痫(性),"Epilepsy, epileptic, epilepsia",G40.9,0.9136343598365784,,,,,
 226,3,伴有,with,,0.9900569915771484,,,,,
 226,4,复杂部分发作,complex partial seizures,G40.2,0.9834638237953186,,,,,
